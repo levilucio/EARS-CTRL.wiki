@@ -19,6 +19,13 @@ this example is taken from [motor controller example](http://plc-scada-dcs.blogs
 ![The sliding door looks like the following:]
 (https://github.com/levilucio/EARS-CTRL/blob/master/SlidingDoors.png)
 
+this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_20.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Quiz Controller**_.
+
+## Quiz Controller:
+
+![The sliding door looks like the following:]
+(https://github.com/levilucio/EARS-CTRL/blob/master/QuizController.png)
+
 this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_18.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Quiz Controller**_.
 
  
