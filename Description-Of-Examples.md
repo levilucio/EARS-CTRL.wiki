@@ -8,7 +8,7 @@ EARS-CTRL project consists of four examples- container fusing, motor controller 
 this example is taken from [Container Fusing example](http://plc-scada-dcs.blogspot.de/2013/12/basic-plc-ladder-programming-training_9518.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Container Fusing Updated**_.
 
 The requirements are presented in the example using ears:
-[requirements](EARS-CTRL/liquidMixer.png)
+[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/liquidMixer.png)
 
 ## Motor Controller:
 
@@ -17,12 +17,18 @@ The requirements are presented in the example using ears:
 
 this example is taken from [motor controller example](http://plc-scada-dcs.blogspot.de/2013/12/basic-plc-ladder-programming-training_1643.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Motor Operation**_.
 
+The requirements are presented in the example using ears:
+[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/MotorOperation.png)
+
 ## Sliding Doors:
 
 ![The sliding door looks like the following:]
 (https://github.com/levilucio/EARS-CTRL/blob/master/SlidingDoors.png)
 
-this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_20.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Quiz Controller**_.
+this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_20.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Sliding Doors**_.
+
+The requirements are presented in the example using ears:
+[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/Automatic%20Door.png)
 
 ## Quiz Controller:
 
@@ -30,5 +36,8 @@ this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogsp
 (https://github.com/levilucio/EARS-CTRL/blob/master/QuizController.png)
 
 this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_18.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Quiz Controller**_.
+
+The requirements are presented in the example using ears:
+[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/quizcontroller.png)
 
  
