@@ -1,4 +1,4 @@
-EARS-CTRL project consists of three examples- container fusing, motor controller and sliding doors. In general, all of them deal with controlling a set of inputs and outputs for a complete system. The description of these examples are given below.
+EARS-CTRL project consists of four examples- container fusing, motor controller quiz controller and sliding doors. In general, all of them deal with controlling a set of inputs and outputs for a complete system. The description of these examples are given below.
 
 ## Container Fusing: 
 
