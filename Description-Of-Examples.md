@@ -7,6 +7,9 @@ EARS-CTRL project consists of four examples- container fusing, motor controller 
  
 this example is taken from [Container Fusing example](http://plc-scada-dcs.blogspot.de/2013/12/basic-plc-ladder-programming-training_9518.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Container Fusing Updated**_.
 
+The requirements are presented in the example using ears:
+[requirements](EARS-CTRL/liquidMixer.png)
+
 ## Motor Controller:
 
 ![The motor controller looks like the following:]
