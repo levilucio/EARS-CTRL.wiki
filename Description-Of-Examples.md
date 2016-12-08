@@ -1,8 +1,8 @@
 EARS-CTRL project consists of four examples- container fusing, motor controller quiz controller and sliding doors. In general, all of them deal with controlling a set of inputs and outputs for a complete system. The description of these examples are given below.
 
-## Container Fusing: 
+## Liquid Mixer: 
 
-![The container fusing looks like the following:]
+![The liquid mixer looks like the following:]
 (https://github.com/levilucio/EARS-CTRL/blob/master/resources/ContainerFusing.JPG)
  
 this example is taken from [Container Fusing example](http://plc-scada-dcs.blogspot.de/2013/12/basic-plc-ladder-programming-training_9518.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Container Fusing Updated**_.
