@@ -1,4 +1,4 @@
-EARS-CTRL project consists of four examples- container fusing, motor controller quiz controller and sliding doors. In general, all of them deal with controlling a set of inputs and outputs for a complete system. The description of these examples are given below.
+The EARS-CTRL project contains four examples - the liquid mixer controller, the motor controller, the quiz controller and the sliding door controller. In general, all of them deal with controlling a set of inputs and outputs for a complete system. The description of these examples are given below.
 
 ## Liquid Mixer: 
 
