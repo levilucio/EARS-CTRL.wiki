@@ -3,12 +3,12 @@ EARS-CTRL project consists of four examples- container fusing, motor controller 
 ## Container Fusing: 
 
 ![The container fusing looks like the following:]
-(https://github.com/levilucio/EARS-CTRL/blob/master/ContainerFusing.JPG)
+(https://github.com/levilucio/EARS-CTRL/blob/master/resources/ContainerFusing.JPG)
  
 this example is taken from [Container Fusing example](http://plc-scada-dcs.blogspot.de/2013/12/basic-plc-ladder-programming-training_9518.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Container Fusing Updated**_.
 
 The requirements are presented in the example using ears:
-[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/liquidMixer.png)
+[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resourcesliquidMixer.png)
 
 ## Motor Controller:
 
@@ -18,7 +18,7 @@ The requirements are presented in the example using ears:
 this example is taken from [motor controller example](http://plc-scada-dcs.blogspot.de/2013/12/basic-plc-ladder-programming-training_1643.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Motor Operation**_.
 
 The requirements are presented in the example using ears:
-[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/MotorOperation.png)
+[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/MotorOperation.png)
 
 ## Sliding Doors:
 
