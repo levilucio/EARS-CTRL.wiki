@@ -2,4 +2,4 @@ Welcome to the EARS-CTRL wiki!
 
 [[Installing EARS-CTRL]]
 
-[[Description of Examples]]
+[[Description of Controller Examples]]
