@@ -1,5 +1,5 @@
 Welcome to the EARS-CTRL wiki!
 
-[[Installing IETS3]]
+[[Installation]]
 
 [[Traffic Light Demonstrator]]
