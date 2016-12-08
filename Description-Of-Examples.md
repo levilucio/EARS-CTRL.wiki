@@ -13,7 +13,7 @@ The requirements are presented in the example using ears:
 ## Motor Controller:
 
 ![The motor controller looks like the following:]
-(https://github.com/levilucio/EARS-CTRL/blob/master/MotorController.JPG)
+(https://github.com/levilucio/EARS-CTRL/blob/master/resources/MotorController.JPG)
 
 this example is taken from [motor controller example](http://plc-scada-dcs.blogspot.de/2013/12/basic-plc-ladder-programming-training_1643.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Motor Operation**_.
 
@@ -23,21 +23,21 @@ The requirements are presented in the example using ears:
 ## Sliding Doors:
 
 ![The sliding door looks like the following:]
-(https://github.com/levilucio/EARS-CTRL/blob/master/SlidingDoors.png)
+(https://github.com/levilucio/EARS-CTRL/blob/master/resources/SlidingDoors.png)
 
 this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_20.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Sliding Doors**_.
 
 The requirements are presented in the example using ears:
-[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/Automatic%20Door.png)
+[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/Automatic%20Door.png)
 
 ## Quiz Controller:
 
 ![The sliding door looks like the following:]
-(https://github.com/levilucio/EARS-CTRL/blob/master/QuizController.png)
+(https://github.com/levilucio/EARS-CTRL/blob/master/resources/QuizController.png)
 
 this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_18.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Quiz Controller**_.
 
 The requirements are presented in the example using ears:
-[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/quizcontroller.png)
+[requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/quizcontroller.png)
 
  
