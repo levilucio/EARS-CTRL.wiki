@@ -1,5 +1,5 @@
 Welcome to the EARS-CTRL wiki!
 
-[[Installation]]
+[[Installing EARS-CTRL]]
 
 [[Description of Examples]]
