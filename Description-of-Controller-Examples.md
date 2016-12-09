@@ -1,5 +1,8 @@
 The EARS-CTRL project contains four examples - the liquid mixer controller, the motor controller, the quiz controller and the sliding door controller. In general, all of them deal with controlling a set of inputs and outputs for a complete system. The description of these examples are given below.
 
+Important Note: The final output controllers use LTL blocks, the generic description of the blocks can be found 
+[here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/block_definitions) 
+
 ## Liquid Mixer: 
 
 ![The liquid mixer looks like the following:]
@@ -9,6 +12,8 @@ this example is taken from [Container Fusing example](http://plc-scada-dcs.blogs
 
 The requirements are presented in the example using ears:
 [requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/liquidMixer.png)
+
+The final controller output is [here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/ContainerFusing.pdf)
 
 ## Motor Controller:
 
@@ -20,6 +25,9 @@ this example is taken from [motor controller example](http://plc-scada-dcs.blogs
 The requirements are presented in the example using ears:
 [requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/MotorOperation.png)
 
+The final controller output is [here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/MotorOperation.pdf)
+
+
 ## Sliding Doors:
 
 ![The sliding door looks like the following:]
@@ -30,6 +38,8 @@ this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogsp
 The requirements are presented in the example using ears:
 [requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/Automatic%20Door.png)
 
+The final controller output is [here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/AutomaticDoor.pdf)
+
 ## Quiz Controller:
 
 ![The quiz controller looks like the following:]
@@ -39,5 +49,7 @@ this example is taken from [Quiz Controller example](http://plc-scada-dcs.blogsp
 
 The requirements are presented in the example using ears:
 [requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/quizcontroller.png)
+
+The final output for controllers is [here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/QuizController.pdf)
 
  
