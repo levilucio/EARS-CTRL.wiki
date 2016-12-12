@@ -25,7 +25,7 @@ this example is taken from [motor controller example](http://plc-scada-dcs.blogs
 The requirements are presented in the example using ears:
 [requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/MotorOperation.png)
 
-The final controller output is [here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/MotorOperation.pdf)
+The final controller output is [here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/motor.pdf)
 
 
 ## Sliding Doors:
