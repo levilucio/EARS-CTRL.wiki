@@ -13,7 +13,7 @@ this example is taken from [Container Fusing example](http://plc-scada-dcs.blogs
 The requirements are presented in the example using ears:
 [requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/liquidMixer.png)
 
-The final controller output is [here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/ContainerFusing.pdf)
+The final controller output is [here](https://github.com/levilucio/EARS-CTRL/blob/master/resources/container.pdf)
 
 ## Motor Controller:
 
