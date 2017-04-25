@@ -30,7 +30,7 @@ The final controller output is [here](https://github.com/levilucio/EARS-CTRL/blo
 
 [[https://github.com/levilucio/EARS-CTRL/blob/master/resources/SlidingDoors.png]]
 
-This example is taken from [Quiz Controller example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_20.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Sliding Doors**_.
+This example is taken from [Sliding Door example](http://plc-scada-dcs.blogspot.de/2014/08/basic-plc-ladder-programming-training_20.html#axzz4S3p9KzeO) of a PLC based controller. The corresponding model in EARS-CTRL project is _**Sliding Doors**_.
 
 The requirements are presented in the example using ears:
 [requirements](https://github.com/levilucio/EARS-CTRL/blob/master/resources/AutomaticDoor.png)
